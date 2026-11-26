@@ -1067,7 +1067,7 @@ let best=0; try{ best=(+localStorage.getItem('rr_best'))||0; }catch(e){}   // pe
 /* ---- Hall of Fame: global leaderboard (Cloudflare Worker) with local fallback ----
    Paste your deployed Worker URL below (no trailing slash). Until it's set, scores
    are kept locally in this browser so the feature still works. See leaderboard/README.md. */
-const LB_URL = 'https://river-raid-scores.tsemachh.workers.dev';
+const LB_URL = 'https://arcade-scores.tsemachh-391.workers.dev';
 const LB = (function(){
   function local(){ try{ return JSON.parse(localStorage.getItem('rr_scores')||'[]'); }catch(e){ return []; } }
   function saveLocal(a){ try{ localStorage.setItem('rr_scores', JSON.stringify(a.slice(0,25))); }catch(e){} }
